@@ -1,0 +1,127 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:l="sap.ui.layout" xmlns:core="sap.ui.core">
+    <ScrollContainer width="100%" vertical="true" focusable="true">
+        <Table id="idTableMateriales" growingThreshold="5000" growing="true" growingScrollToLoad="true" items="{ 
+            path: 'oBindTable>/', 
+            sorter : {
+				path : 'idNroControl',
+				group : true
+			}}">
+            <columns hAlign="Center">
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableNControl}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableClaseDoc}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTablePosicion}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableTipoImpuesto}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableTipoPosicion}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableMaterial}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableCentro}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableAlmacen}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableCantidad}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableSolicitante}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableNNecesidad}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableFechaEntrega}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableTextoBreve}" />
+                </Column>
+                <Column width="25rem">
+                    <Text text="{i18n>columnTableNotaInterna}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableProvFijo}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTablePrecio}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableMoneda}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableClVal}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableOrgCompra}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableCtaMay}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableEPEP}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableCeCo}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableOI}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableCentroSuministro}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableAlmacenEmisor}" />
+                </Column>
+                <Column width="8rem">
+                    <Text text="{i18n>columnTableFolioBPM}" />
+                </Column>
+                <Column width="25rem">
+                    <Text text="{i18n>columnTableTextoCabecera}" />
+                </Column>
+            </columns>
+            <items>
+                <ColumnListItem id="idTableMasterTemp">
+                    <cells>
+                        <Text text="{oBindTable>idNroControl}" />
+                        <Text text="{oBindTable>claseDoc}" />
+                        <Text text="{oBindTable>posSolped}" />
+                        <Text text="{oBindTable>tipoImputacion}" />
+                        <Text text="{oBindTable>tipoPosicion}" />
+                        <Text text="{oBindTable>material}" />
+                        <Text text="{oBindTable>centro}" />
+                        <Text text="{oBindTable>almacen}" />
+                        <Text text="{oBindTable>cantidad}" />
+                        <Text text="{oBindTable>solicitante}" />
+                        <Text text="{oBindTable>nroNecesidad}" />
+                        <Text text="{oBindTable>fechaEntrega}" />
+                        <Text text="{oBindTable>textoBreve}" />
+                        <Text text="{oBindTable>notaInterna}" />
+                        <Text text="{oBindTable>nroProvFijo}" />
+                        <Text text="{oBindTable>precio}" />
+                        <Text text="{oBindTable>moneda}" />
+                        <Text text="{oBindTable>claseValoracion}" />
+                        <Text text="{oBindTable>orgCompras}" />
+                        <Text text="{oBindTable>ctaMayor}" />
+                        <Text text="{oBindTable>elementoPEP}" />
+                        <Text text="{oBindTable>centroCostos}" />
+                        <Text text="{oBindTable>orden}" />
+                        <Text text="{oBindTable>centroSum}" />
+                        <Text text="{oBindTable>almEmisor}" />
+                        <Text text="{oBindTable>Folio}" />
+                        <Text text="{oBindTable>TextHeader}" />
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </ScrollContainer>
+</core:FragmentDefinition>
